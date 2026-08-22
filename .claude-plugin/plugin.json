@@ -1,0 +1,21 @@
+{
+  "name": "clear-language",
+  "displayName": "Clear Language",
+  "version": "0.1.0",
+  "description": "Always-on plain-language output. Applies ASD-STE100 principles, Argentina's lenguaje claro rules, and anti-AI-slop doctrine to every response, in any language, with no skill or command to invoke.",
+  "author": {
+    "name": "Shlomo Serber",
+    "url": "https://github.com/ShlomoSerber"
+  },
+  "repository": "https://github.com/ShlomoSerber/claude_code_clear_language_plugin",
+  "license": "MIT",
+  "keywords": [
+    "plain-language",
+    "lenguaje-claro",
+    "ste100",
+    "simplified-technical-english",
+    "anti-slop",
+    "output-style",
+    "writing"
+  ]
+}

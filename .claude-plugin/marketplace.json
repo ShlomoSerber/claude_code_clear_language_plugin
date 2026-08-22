@@ -1,0 +1,15 @@
+{
+  "name": "shlomo-serber",
+  "description": "Plugins by Shlomo Serber. Currently: clear-language, always-on plain-language output for Claude Code.",
+  "owner": {
+    "name": "Shlomo Serber",
+    "url": "https://github.com/ShlomoSerber"
+  },
+  "plugins": [
+    {
+      "name": "clear-language",
+      "source": "./",
+      "description": "Always-on plain-language output: STE-100 principles, lenguaje claro, and anti-AI-slop rules in every response, any language."
+    }
+  ]
+}
